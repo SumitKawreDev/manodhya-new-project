@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Brand Color Tokens */
+    --color-forest-green: #0B211C;
+    --color-deep-green: #12352B;
+    --color-gold: #C9A24A;
+    --color-champagne: #E7D5A0;
+    --color-warm-offwhite: #F7F6F1;
+    --color-white: #FFFFFF;
+    --color-text-primary: #18352C;
+    --color-text-secondary: #46534D;
+
+    /* Typography Tokens */
+    --font-display: 'Cinzel', 'Playfair Display', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+    /* Layout & Spacing Tokens */
+    --container-max: 85rem; /* 1360px */
+    --header-height: 5rem;  /* 80px - ready for upcoming Navbar */
+    --section-py-mobile: 3.5rem;
+    --section-py-desktop: 6rem;
+
+    /* Border Radius Tokens */
+    --radius-sm: 0.375rem;
+    --radius-md: 0.5rem;
+    --radius-lg: 0.75rem;
+
+    /* Shadow Tokens */
+    --shadow-subtle: 0 4px 20px -2px rgba(11, 33, 28, 0.06);
+    --shadow-elevated: 0 20px 40px -15px rgba(11, 33, 28, 0.12);
+    --shadow-gold: 0 8px 25px -4px rgba(201, 162, 74, 0.28);
+
+    /* Transition Duration Tokens */
+    --duration-fast: 150ms;
+    --duration-base: 250ms;
+    --duration-slow: 400ms;
+
+    color-scheme: light;
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-text-primary);
+    background-color: var(--color-warm-offwhite);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    overflow-x: clip;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background-color: var(--color-warm-offwhite);
+    color: var(--color-text-primary);
+    font-size: 1rem;
+    line-height: 1.6;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    color: var(--color-forest-green);
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    margin: 0;
+  }
+
+  p {
+    margin: 0;
+  }
+
+  img,
+  picture,
+  video,
+  canvas,
+  svg {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Accessible keyboard focus indicator */
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 3px;
+  }
+}
+
+/* Reduced motion compliance */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
