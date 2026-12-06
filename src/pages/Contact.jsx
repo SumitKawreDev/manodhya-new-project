@@ -2,6 +2,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, useReducedMotion } from 'framer-motion';
+import ResponsiveImage from '../components/ui/ResponsiveImage';
 import {
   Home,
   Headset,
@@ -21,7 +22,7 @@ import {
 } from 'lucide-react';
 
 // 1. Update this filename if your entrance asset in src/assets/hero/ has a different name
-import entranceVisualImg from '../assets/about/manodhya-entrance-gate.png';
+import entranceVisualImg from '../assets/about/manodhya-entrance-gate.webp';
 
 // ============================================================================
 // CONTACT & API CONFIGURATION
@@ -335,10 +336,11 @@ export default function Contact() {
         className="pointer-events-none absolute bottom-0 left-0 z-0 hidden w-[44%] max-w-[620px] lg:block"
       >
         <div className="relative h-[430px] w-full overflow-hidden">
-          <img
+          <ResponsiveImage
             src={entranceVisualImg}
             alt=""
             className="h-full w-full object-cover object-left-bottom opacity-95"
+            sizes="(min-width: 1024px) 44vw, 100vw"
           />
           {/* Smooth Top, Right, and Bottom Cream Gradient Blends */}
           <div className="absolute inset-0 bg-gradient-to-t from-[#F8F4EA] via-transparent to-[#F8F4EA]" />
@@ -596,10 +598,11 @@ export default function Contact() {
 
             {/* Mobile/Tablet Blended Entrance Visual (Shown neatly below Contact Information on <1024px) */}
             <div className="relative mt-8 h-52 w-full overflow-hidden rounded-2xl border border-[#C9A24A]/35 lg:hidden">
-              <img
+              <ResponsiveImage
                 src={entranceVisualImg}
                 alt="Manodhya Residency Entrance"
                 className="h-full w-full object-cover"
+                sizes="100vw"
               />
               <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#F8F4EA]/80 via-transparent to-transparent" />
             </div>

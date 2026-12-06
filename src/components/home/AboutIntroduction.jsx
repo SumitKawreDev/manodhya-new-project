@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion, useReducedMotion } from 'framer-motion';
+import ResponsiveImage from '../ui/ResponsiveImage';
 import {
   Route,
   Leaf,
@@ -11,10 +12,10 @@ import {
 } from 'lucide-react';
 
 // 1. Update these 4 filenames to match the exact filenames in your src/assets/hero/ folder
-import mainAerialImg from '../../assets/hero/aerial-overview.png';
-import wideRoadsImg from '../../assets/hero/wide-internal-roads.png';
-import greenSpacesImg from '../../assets/hero/landscaped-green-spaces.png';
-import plannedPlotsImg from '../../assets/hero/well-planned-plots.png';
+import mainAerialImg from '../../assets/hero/aerial-overview.webp';
+import wideRoadsImg from '../../assets/hero/wide-internal-roads.webp';
+import greenSpacesImg from '../../assets/hero/landscaped-green-spaces.webp';
+import plannedPlotsImg from '../../assets/hero/well-planned-plots.webp';
 
 // Optional: If your project has a shared Container component, you can uncomment the import below
 // and replace the outer max-w-[1500px] wrapper div with <Container>.
@@ -255,10 +256,12 @@ export default function AboutIntroduction() {
                 viewport={{ once: true, amount: 0.2 }}
                 className="group relative overflow-hidden rounded-[22px] border-2 border-[#E6C56A]/60 bg-[#18352C] shadow-[0_20px_50px_rgba(11,33,28,0.18)]"
               >
-                <img
+                <ResponsiveImage
                   src={mainAerialImg}
                   alt="Manodhya Residency Aerial Project Overview"
-                  className="aspect-[16/10] w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                  className="h-[280px] w-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105 sm:h-[340px] lg:h-[390px] xl:h-[420px]"
+                  loading="lazy"
+                  sizes="(min-width: 1024px) 58vw, 100vw"
                 />
                 {/* Subtle Bottom Vignette so Overlapping Cards Pop */}
                 <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0B211C]/45 via-transparent to-transparent" />
@@ -282,10 +285,11 @@ export default function AboutIntroduction() {
                     >
                       {/* Card Image */}
                       <div className="aspect-[16/11] w-full overflow-hidden">
-                        <img
+                        <ResponsiveImage
                           src={card.image}
                           alt={card.title}
                           className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-110"
+                          sizes="(min-width: 640px) 33vw, 100vw"
                         />
                       </div>
 

@@ -11,11 +11,27 @@ import Contact from './pages/Contact';
 import NotFound from './pages/NotFound';
 
 function ScrollToTop() {
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
 
   useEffect(() => {
-    window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
-  }, [pathname]);
+    const frameId = window.requestAnimationFrame(() => {
+      if (hash) {
+        const target = document.querySelector(hash);
+        if (target) {
+          const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+          window.__lenis?.scrollTo(target, {
+            offset: -112,
+            immediate: reduceMotion,
+          });
+          return;
+        }
+      }
+
+      window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+    });
+
+    return () => window.cancelAnimationFrame(frameId);
+  }, [pathname, hash]);
 
   return null;
 }

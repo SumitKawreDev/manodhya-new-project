@@ -1,0 +1,923 @@
+{
+  "images": {
+    "about/direct-enquiries-mobile.webp": {
+      "width": 1671,
+      "height": 941,
+      "sourceBytes": 1955508,
+      "optimizedBytes": 124140,
+      "variants": [
+        {
+          "width": 320,
+          "path": "about/direct-enquiries-mobile-320.webp",
+          "bytes": 14678
+        },
+        {
+          "width": 480,
+          "path": "about/direct-enquiries-mobile-480.webp",
+          "bytes": 25158
+        },
+        {
+          "width": 768,
+          "path": "about/direct-enquiries-mobile-768.webp",
+          "bytes": 46858
+        },
+        {
+          "width": 1280,
+          "path": "about/direct-enquiries-mobile-1280.webp",
+          "bytes": 88738
+        },
+        {
+          "width": 1600,
+          "path": "about/direct-enquiries-mobile-1600.webp",
+          "bytes": 118028
+        }
+      ]
+    },
+    "about/explore-layout-aerial.webp": {
+      "width": 1672,
+      "height": 941,
+      "sourceBytes": 3171193,
+      "optimizedBytes": 418296,
+      "variants": [
+        {
+          "width": 320,
+          "path": "about/explore-layout-aerial-320.webp",
+          "bytes": 24614
+        },
+        {
+          "width": 480,
+          "path": "about/explore-layout-aerial-480.webp",
+          "bytes": 52018
+        },
+        {
+          "width": 768,
+          "path": "about/explore-layout-aerial-768.webp",
+          "bytes": 117608
+        },
+        {
+          "width": 1280,
+          "path": "about/explore-layout-aerial-1280.webp",
+          "bytes": 276468
+        },
+        {
+          "width": 1600,
+          "path": "about/explore-layout-aerial-1600.webp",
+          "bytes": 386290
+        }
+      ]
+    },
+    "about/green-areas.webp": {
+      "width": 2172,
+      "height": 724,
+      "sourceBytes": 2546341,
+      "optimizedBytes": 280988,
+      "variants": [
+        {
+          "width": 320,
+          "path": "about/green-areas-320.webp",
+          "bytes": 10896
+        },
+        {
+          "width": 480,
+          "path": "about/green-areas-480.webp",
+          "bytes": 21546
+        },
+        {
+          "width": 768,
+          "path": "about/green-areas-768.webp",
+          "bytes": 49448
+        },
+        {
+          "width": 1280,
+          "path": "about/green-areas-1280.webp",
+          "bytes": 122614
+        },
+        {
+          "width": 1600,
+          "path": "about/green-areas-1600.webp",
+          "bytes": 176382
+        }
+      ]
+    },
+    "about/interactive-plot-laptop.webp": {
+      "width": 1672,
+      "height": 941,
+      "sourceBytes": 2108479,
+      "optimizedBytes": 181558,
+      "variants": [
+        {
+          "width": 320,
+          "path": "about/interactive-plot-laptop-320.webp",
+          "bytes": 16722
+        },
+        {
+          "width": 480,
+          "path": "about/interactive-plot-laptop-480.webp",
+          "bytes": 31192
+        },
+        {
+          "width": 768,
+          "path": "about/interactive-plot-laptop-768.webp",
+          "bytes": 62408
+        },
+        {
+          "width": 1280,
+          "path": "about/interactive-plot-laptop-1280.webp",
+          "bytes": 126800
+        },
+        {
+          "width": 1600,
+          "path": "about/interactive-plot-laptop-1600.webp",
+          "bytes": 170606
+        }
+      ]
+    },
+    "about/manodhya-entrance-gate.webp": {
+      "width": 1672,
+      "height": 941,
+      "sourceBytes": 2365301,
+      "optimizedBytes": 242630,
+      "variants": [
+        {
+          "width": 320,
+          "path": "about/manodhya-entrance-gate-320.webp",
+          "bytes": 18824
+        },
+        {
+          "width": 480,
+          "path": "about/manodhya-entrance-gate-480.webp",
+          "bytes": 36652
+        },
+        {
+          "width": 768,
+          "path": "about/manodhya-entrance-gate-768.webp",
+          "bytes": 77702
+        },
+        {
+          "width": 1280,
+          "path": "about/manodhya-entrance-gate-1280.webp",
+          "bytes": 165658
+        },
+        {
+          "width": 1600,
+          "path": "about/manodhya-entrance-gate-1600.webp",
+          "bytes": 229458
+        }
+      ]
+    },
+    "hero/aerial-overview.webp": {
+      "width": 1671,
+      "height": 941,
+      "sourceBytes": 3059086,
+      "optimizedBytes": 411988,
+      "variants": [
+        {
+          "width": 320,
+          "path": "hero/aerial-overview-320.webp",
+          "bytes": 21978
+        },
+        {
+          "width": 480,
+          "path": "hero/aerial-overview-480.webp",
+          "bytes": 46728
+        },
+        {
+          "width": 768,
+          "path": "hero/aerial-overview-768.webp",
+          "bytes": 112006
+        },
+        {
+          "width": 1280,
+          "path": "hero/aerial-overview-1280.webp",
+          "bytes": 271964
+        },
+        {
+          "width": 1600,
+          "path": "hero/aerial-overview-1600.webp",
+          "bytes": 382228
+        }
+      ]
+    },
+    "hero/amenities-main.webp": {
+      "width": 1672,
+      "height": 941,
+      "sourceBytes": 3392472,
+      "optimizedBytes": 510808,
+      "variants": [
+        {
+          "width": 320,
+          "path": "hero/amenities-main-320.webp",
+          "bytes": 28512
+        },
+        {
+          "width": 480,
+          "path": "hero/amenities-main-480.webp",
+          "bytes": 61260
+        },
+        {
+          "width": 768,
+          "path": "hero/amenities-main-768.webp",
+          "bytes": 144676
+        },
+        {
+          "width": 1280,
+          "path": "hero/amenities-main-1280.webp",
+          "bytes": 340154
+        },
+        {
+          "width": 1600,
+          "path": "hero/amenities-main-1600.webp",
+          "bytes": 470908
+        }
+      ]
+    },
+    "hero/balaghat-bus-stand.webp": {
+      "width": 1918,
+      "height": 820,
+      "sourceBytes": 2584068,
+      "optimizedBytes": 305234,
+      "variants": [
+        {
+          "width": 320,
+          "path": "hero/balaghat-bus-stand-320.webp",
+          "bytes": 15634
+        },
+        {
+          "width": 480,
+          "path": "hero/balaghat-bus-stand-480.webp",
+          "bytes": 31338
+        },
+        {
+          "width": 768,
+          "path": "hero/balaghat-bus-stand-768.webp",
+          "bytes": 70856
+        },
+        {
+          "width": 1280,
+          "path": "hero/balaghat-bus-stand-1280.webp",
+          "bytes": 165582
+        },
+        {
+          "width": 1600,
+          "path": "hero/balaghat-bus-stand-1600.webp",
+          "bytes": 234200
+        }
+      ]
+    },
+    "hero/balaghat-district-hospital.webp": {
+      "width": 1918,
+      "height": 820,
+      "sourceBytes": 2435883,
+      "optimizedBytes": 260600,
+      "variants": [
+        {
+          "width": 320,
+          "path": "hero/balaghat-district-hospital-320.webp",
+          "bytes": 14044
+        },
+        {
+          "width": 480,
+          "path": "hero/balaghat-district-hospital-480.webp",
+          "bytes": 27190
+        },
+        {
+          "width": 768,
+          "path": "hero/balaghat-district-hospital-768.webp",
+          "bytes": 59324
+        },
+        {
+          "width": 1280,
+          "path": "hero/balaghat-district-hospital-1280.webp",
+          "bytes": 141542
+        },
+        {
+          "width": 1600,
+          "path": "hero/balaghat-district-hospital-1600.webp",
+          "bytes": 196690
+        }
+      ]
+    },
+    "hero/balaghat-railway-station.webp": {
+      "width": 1918,
+      "height": 820,
+      "sourceBytes": 2413099,
+      "optimizedBytes": 238090,
+      "variants": [
+        {
+          "width": 320,
+          "path": "hero/balaghat-railway-station-320.webp",
+          "bytes": 12168
+        },
+        {
+          "width": 480,
+          "path": "hero/balaghat-railway-station-480.webp",
+          "bytes": 23794
+        },
+        {
+          "width": 768,
+          "path": "hero/balaghat-railway-station-768.webp",
+          "bytes": 54084
+        },
+        {
+          "width": 1280,
+          "path": "hero/balaghat-railway-station-1280.webp",
+          "bytes": 128710
+        },
+        {
+          "width": 1600,
+          "path": "hero/balaghat-railway-station-1600.webp",
+          "bytes": 180528
+        }
+      ]
+    },
+    "hero/connect-project-team.webp": {
+      "width": 1918,
+      "height": 820,
+      "sourceBytes": 2440152,
+      "optimizedBytes": 233972,
+      "variants": [
+        {
+          "width": 320,
+          "path": "hero/connect-project-team-320.webp",
+          "bytes": 17586
+        },
+        {
+          "width": 480,
+          "path": "hero/connect-project-team-480.webp",
+          "bytes": 34828
+        },
+        {
+          "width": 768,
+          "path": "hero/connect-project-team-768.webp",
+          "bytes": 73762
+        },
+        {
+          "width": 1280,
+          "path": "hero/connect-project-team-1280.webp",
+          "bytes": 146142
+        },
+        {
+          "width": 1600,
+          "path": "hero/connect-project-team-1600.webp",
+          "bytes": 191246
+        }
+      ]
+    },
+    "hero/drainage.webp": {
+      "width": 1536,
+      "height": 1024,
+      "sourceBytes": 2743950,
+      "optimizedBytes": 313274,
+      "variants": [
+        {
+          "width": 320,
+          "path": "hero/drainage-320.webp",
+          "bytes": 27628
+        },
+        {
+          "width": 480,
+          "path": "hero/drainage-480.webp",
+          "bytes": 56034
+        },
+        {
+          "width": 768,
+          "path": "hero/drainage-768.webp",
+          "bytes": 117440
+        },
+        {
+          "width": 1280,
+          "path": "hero/drainage-1280.webp",
+          "bytes": 245044
+        }
+      ]
+    },
+    "hero/electricity.webp": {
+      "width": 1672,
+      "height": 941,
+      "sourceBytes": 2753489,
+      "optimizedBytes": 330418,
+      "variants": [
+        {
+          "width": 320,
+          "path": "hero/electricity-320.webp",
+          "bytes": 19224
+        },
+        {
+          "width": 480,
+          "path": "hero/electricity-480.webp",
+          "bytes": 40920
+        },
+        {
+          "width": 768,
+          "path": "hero/electricity-768.webp",
+          "bytes": 95036
+        },
+        {
+          "width": 1280,
+          "path": "hero/electricity-1280.webp",
+          "bytes": 220972
+        },
+        {
+          "width": 1600,
+          "path": "hero/electricity-1600.webp",
+          "bytes": 307232
+        }
+      ]
+    },
+    "hero/explore-layout-aerial.webp": {
+      "width": 1672,
+      "height": 941,
+      "sourceBytes": 3212343,
+      "optimizedBytes": 434808,
+      "variants": [
+        {
+          "width": 320,
+          "path": "hero/explore-layout-aerial-320.webp",
+          "bytes": 23246
+        },
+        {
+          "width": 480,
+          "path": "hero/explore-layout-aerial-480.webp",
+          "bytes": 50528
+        },
+        {
+          "width": 768,
+          "path": "hero/explore-layout-aerial-768.webp",
+          "bytes": 121386
+        },
+        {
+          "width": 1280,
+          "path": "hero/explore-layout-aerial-1280.webp",
+          "bytes": 287556
+        },
+        {
+          "width": 1600,
+          "path": "hero/explore-layout-aerial-1600.webp",
+          "bytes": 407672
+        }
+      ]
+    },
+    "hero/govind-palace-marriage-garden.webp": {
+      "width": 1918,
+      "height": 820,
+      "sourceBytes": 2346235,
+      "optimizedBytes": 271296,
+      "variants": [
+        {
+          "width": 320,
+          "path": "hero/govind-palace-marriage-garden-320.webp",
+          "bytes": 14416
+        },
+        {
+          "width": 480,
+          "path": "hero/govind-palace-marriage-garden-480.webp",
+          "bytes": 28528
+        },
+        {
+          "width": 768,
+          "path": "hero/govind-palace-marriage-garden-768.webp",
+          "bytes": 64722
+        },
+        {
+          "width": 1280,
+          "path": "hero/govind-palace-marriage-garden-1280.webp",
+          "bytes": 149676
+        },
+        {
+          "width": 1600,
+          "path": "hero/govind-palace-marriage-garden-1600.webp",
+          "bytes": 208046
+        }
+      ]
+    },
+    "hero/green-areas.webp": {
+      "width": 1672,
+      "height": 941,
+      "sourceBytes": 2906079,
+      "optimizedBytes": 388918,
+      "variants": [
+        {
+          "width": 320,
+          "path": "hero/green-areas-320.webp",
+          "bytes": 23774
+        },
+        {
+          "width": 480,
+          "path": "hero/green-areas-480.webp",
+          "bytes": 49580
+        },
+        {
+          "width": 768,
+          "path": "hero/green-areas-768.webp",
+          "bytes": 112516
+        },
+        {
+          "width": 1280,
+          "path": "hero/green-areas-1280.webp",
+          "bytes": 261274
+        },
+        {
+          "width": 1600,
+          "path": "hero/green-areas-1600.webp",
+          "bytes": 363326
+        }
+      ]
+    },
+    "hero/internal-roads.webp": {
+      "width": 1672,
+      "height": 941,
+      "sourceBytes": 3012710,
+      "optimizedBytes": 390682,
+      "variants": [
+        {
+          "width": 320,
+          "path": "hero/internal-roads-320.webp",
+          "bytes": 21012
+        },
+        {
+          "width": 480,
+          "path": "hero/internal-roads-480.webp",
+          "bytes": 45262
+        },
+        {
+          "width": 768,
+          "path": "hero/internal-roads-768.webp",
+          "bytes": 106134
+        },
+        {
+          "width": 1280,
+          "path": "hero/internal-roads-1280.webp",
+          "bytes": 259204
+        },
+        {
+          "width": 1600,
+          "path": "hero/internal-roads-1600.webp",
+          "bytes": 362532
+        }
+      ]
+    },
+    "hero/landscaped-green-spaces.webp": {
+      "width": 1586,
+      "height": 992,
+      "sourceBytes": 3384758,
+      "optimizedBytes": 502210,
+      "variants": [
+        {
+          "width": 320,
+          "path": "hero/landscaped-green-spaces-320.webp",
+          "bytes": 26732
+        },
+        {
+          "width": 480,
+          "path": "hero/landscaped-green-spaces-480.webp",
+          "bytes": 58900
+        },
+        {
+          "width": 768,
+          "path": "hero/landscaped-green-spaces-768.webp",
+          "bytes": 144274
+        },
+        {
+          "width": 1280,
+          "path": "hero/landscaped-green-spaces-1280.webp",
+          "bytes": 358086
+        }
+      ]
+    },
+    "hero/location-aerial-map-clean.webp": {
+      "width": 1586,
+      "height": 992,
+      "sourceBytes": 3535838,
+      "optimizedBytes": 517450,
+      "variants": [
+        {
+          "width": 320,
+          "path": "hero/location-aerial-map-clean-320.webp",
+          "bytes": 30032
+        },
+        {
+          "width": 480,
+          "path": "hero/location-aerial-map-clean-480.webp",
+          "bytes": 65322
+        },
+        {
+          "width": 768,
+          "path": "hero/location-aerial-map-clean-768.webp",
+          "bytes": 159320
+        },
+        {
+          "width": 1280,
+          "path": "hero/location-aerial-map-clean-1280.webp",
+          "bytes": 376572
+        }
+      ]
+    },
+    "hero/manodhya-entrance-gate.webp": {
+      "width": 1671,
+      "height": 941,
+      "sourceBytes": 2675289,
+      "optimizedBytes": 336164,
+      "variants": [
+        {
+          "width": 320,
+          "path": "hero/manodhya-entrance-gate-320.webp",
+          "bytes": 19620
+        },
+        {
+          "width": 480,
+          "path": "hero/manodhya-entrance-gate-480.webp",
+          "bytes": 40426
+        },
+        {
+          "width": 768,
+          "path": "hero/manodhya-entrance-gate-768.webp",
+          "bytes": 93762
+        },
+        {
+          "width": 1280,
+          "path": "hero/manodhya-entrance-gate-1280.webp",
+          "bytes": 222174
+        },
+        {
+          "width": 1600,
+          "path": "hero/manodhya-entrance-gate-1600.webp",
+          "bytes": 312740
+        }
+      ]
+    },
+    "hero/master-plan-aerial.webp": {
+      "width": 1536,
+      "height": 1024,
+      "sourceBytes": 3376496,
+      "optimizedBytes": 482568,
+      "variants": [
+        {
+          "width": 320,
+          "path": "hero/master-plan-aerial-320.webp",
+          "bytes": 30400
+        },
+        {
+          "width": 480,
+          "path": "hero/master-plan-aerial-480.webp",
+          "bytes": 64442
+        },
+        {
+          "width": 768,
+          "path": "hero/master-plan-aerial-768.webp",
+          "bytes": 153406
+        },
+        {
+          "width": 1280,
+          "path": "hero/master-plan-aerial-1280.webp",
+          "bytes": 360924
+        }
+      ]
+    },
+    "hero/national-highway-nh543.webp": {
+      "width": 1918,
+      "height": 820,
+      "sourceBytes": 2595168,
+      "optimizedBytes": 291526,
+      "variants": [
+        {
+          "width": 320,
+          "path": "hero/national-highway-nh543-320.webp",
+          "bytes": 14304
+        },
+        {
+          "width": 480,
+          "path": "hero/national-highway-nh543-480.webp",
+          "bytes": 28452
+        },
+        {
+          "width": 768,
+          "path": "hero/national-highway-nh543-768.webp",
+          "bytes": 65350
+        },
+        {
+          "width": 1280,
+          "path": "hero/national-highway-nh543-1280.webp",
+          "bytes": 156894
+        },
+        {
+          "width": 1600,
+          "path": "hero/national-highway-nh543-1600.webp",
+          "bytes": 222490
+        }
+      ]
+    },
+    "hero/other-facilities.webp": {
+      "width": 1672,
+      "height": 941,
+      "sourceBytes": 3096880,
+      "optimizedBytes": 443914,
+      "variants": [
+        {
+          "width": 320,
+          "path": "hero/other-facilities-320.webp",
+          "bytes": 25282
+        },
+        {
+          "width": 480,
+          "path": "hero/other-facilities-480.webp",
+          "bytes": 54422
+        },
+        {
+          "width": 768,
+          "path": "hero/other-facilities-768.webp",
+          "bytes": 125720
+        },
+        {
+          "width": 1280,
+          "path": "hero/other-facilities-1280.webp",
+          "bytes": 296472
+        },
+        {
+          "width": 1600,
+          "path": "hero/other-facilities-1600.webp",
+          "bytes": 408324
+        }
+      ]
+    },
+    "hero/request-plot-information.webp": {
+      "width": 1670,
+      "height": 941,
+      "sourceBytes": 1967993,
+      "optimizedBytes": 147368,
+      "variants": [
+        {
+          "width": 320,
+          "path": "hero/request-plot-information-320.webp",
+          "bytes": 15176
+        },
+        {
+          "width": 480,
+          "path": "hero/request-plot-information-480.webp",
+          "bytes": 27810
+        },
+        {
+          "width": 768,
+          "path": "hero/request-plot-information-768.webp",
+          "bytes": 53312
+        },
+        {
+          "width": 1280,
+          "path": "hero/request-plot-information-1280.webp",
+          "bytes": 106340
+        },
+        {
+          "width": 1600,
+          "path": "hero/request-plot-information-1600.webp",
+          "bytes": 137810
+        }
+      ]
+    },
+    "hero/review-confirmed-details.webp": {
+      "width": 1670,
+      "height": 941,
+      "sourceBytes": 2186286,
+      "optimizedBytes": 155210,
+      "variants": [
+        {
+          "width": 320,
+          "path": "hero/review-confirmed-details-320.webp",
+          "bytes": 13654
+        },
+        {
+          "width": 480,
+          "path": "hero/review-confirmed-details-480.webp",
+          "bytes": 25322
+        },
+        {
+          "width": 768,
+          "path": "hero/review-confirmed-details-768.webp",
+          "bytes": 50368
+        },
+        {
+          "width": 1280,
+          "path": "hero/review-confirmed-details-1280.webp",
+          "bytes": 107310
+        },
+        {
+          "width": 1600,
+          "path": "hero/review-confirmed-details-1600.webp",
+          "bytes": 145242
+        }
+      ]
+    },
+    "hero/well-planned-plots.webp": {
+      "width": 1586,
+      "height": 992,
+      "sourceBytes": 2920925,
+      "optimizedBytes": 356368,
+      "variants": [
+        {
+          "width": 320,
+          "path": "hero/well-planned-plots-320.webp",
+          "bytes": 20286
+        },
+        {
+          "width": 480,
+          "path": "hero/well-planned-plots-480.webp",
+          "bytes": 42738
+        },
+        {
+          "width": 768,
+          "path": "hero/well-planned-plots-768.webp",
+          "bytes": 101220
+        },
+        {
+          "width": 1280,
+          "path": "hero/well-planned-plots-1280.webp",
+          "bytes": 254860
+        }
+      ]
+    },
+    "hero/wide-internal-roads.webp": {
+      "width": 1586,
+      "height": 992,
+      "sourceBytes": 3194122,
+      "optimizedBytes": 448828,
+      "variants": [
+        {
+          "width": 320,
+          "path": "hero/wide-internal-roads-320.webp",
+          "bytes": 28940
+        },
+        {
+          "width": 480,
+          "path": "hero/wide-internal-roads-480.webp",
+          "bytes": 61268
+        },
+        {
+          "width": 768,
+          "path": "hero/wide-internal-roads-768.webp",
+          "bytes": 140734
+        },
+        {
+          "width": 1280,
+          "path": "hero/wide-internal-roads-1280.webp",
+          "bytes": 330502
+        }
+      ]
+    }
+  },
+  "publicImages": {
+    "assets/optimized/manodhya-hero-poster-cda7bab5.webp": {
+      "width": 1671,
+      "height": 941,
+      "sourceBytes": 2579435,
+      "optimizedBytes": 294894,
+      "variants": [
+        {
+          "width": 320,
+          "path": "assets/optimized/manodhya-hero-poster-cda7bab5-320.webp",
+          "bytes": 18976
+        },
+        {
+          "width": 480,
+          "path": "assets/optimized/manodhya-hero-poster-cda7bab5-480.webp",
+          "bytes": 40490
+        },
+        {
+          "width": 768,
+          "path": "assets/optimized/manodhya-hero-poster-cda7bab5-768.webp",
+          "bytes": 93016
+        },
+        {
+          "width": 1280,
+          "path": "assets/optimized/manodhya-hero-poster-cda7bab5-1280.webp",
+          "bytes": 211054
+        },
+        {
+          "width": 1600,
+          "path": "assets/optimized/manodhya-hero-poster-cda7bab5-1600.webp",
+          "bytes": 280508
+        }
+      ]
+    },
+    "assets/optimized/manodhya-logo-8d6d879e.webp": {
+      "width": 791,
+      "height": 315,
+      "sourceBytes": 156436,
+      "optimizedBytes": 42488,
+      "variants": [
+        {
+          "width": 320,
+          "path": "assets/optimized/manodhya-logo-8d6d879e-320.webp",
+          "bytes": 15950
+        },
+        {
+          "width": 480,
+          "path": "assets/optimized/manodhya-logo-8d6d879e-480.webp",
+          "bytes": 25796
+        },
+        {
+          "width": 768,
+          "path": "assets/optimized/manodhya-logo-8d6d879e-768.webp",
+          "bytes": 47418
+        }
+      ]
+    }
+  }
+}

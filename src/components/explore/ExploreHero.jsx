@@ -1,19 +1,32 @@
 // src/components/explore/ExploreHero.jsx
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Box, ArrowRight, Calendar, Info } from 'lucide-react';
+import { Box, ArrowRight, Calendar } from 'lucide-react';
+import ResponsiveImage from '../ui/ResponsiveImage';
 
-// Update this filename if your grand entrance asset in src/assets/hero/ has a different name
-import heroEntranceImg from '../../assets/hero/manodhya-entrance-gate-new.png';
+import heroEntranceImg from '../../assets/about/manodhya-entrance-gate.webp';
 
 export default function ExploreHero({ onExploreClick }) {
   return (
-    <section className="relative overflow-hidden border-b border-[#C9A24A]/30 bg-[#F8F4EA]">
-      <div className="mx-auto max-w-[1430px] px-4 sm:px-0 py-10 sm:py-12 lg:py-0">
-        <div className="grid grid-cols-1 lg:grid-cols-12">
+    <section className="relative isolate min-h-[400px] w-full overflow-hidden border-b border-[#C9A24A]/25 bg-[#F8F4EA] lg:min-h-[450px]">
+      <div className="absolute inset-0 z-0">
+        <ResponsiveImage
+          src={heroEntranceImg}
+          alt="Manodhya Residency Grand Entrance"
+          className="h-full w-full object-cover object-center"
+          loading="eager"
+          fetchPriority="high"
+          sizes="100vw"
+        />
+        <div className="absolute inset-0 hidden bg-gradient-to-r from-[#F8F4EA] via-[#F8F4EA]/75 to-[#F8F4EA]/10 lg:block" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#F8F4EA]/95 via-[#F8F4EA]/85 to-[#F8F4EA]/35 lg:hidden" />
+      </div>
+
+      <div className="relative z-10 mx-auto flex min-h-[650px] max-w-[1400px] items-center px-0 py-16 sm:py-20 lg:min-h-[680px] lg:py-20">
+        <div className="grid w-full grid-cols-1 items-center lg:grid-cols-12">
           
           {/* Left Content Column */}
-          <div className="relative z-10 flex flex-col justify-center px-4 py-20 sm:px-8 lg:col-span-5 lg:pt-36 lg:pb-12 xl:pt-40 xl:pl-14">
+          <div className="relative z-10 flex flex-col justify-center px-4 py-10 sm:px-8 lg:col-span-6 lg:py-16 xl:pl-12">
             {/* Breadcrumb */}
             <nav aria-label="Breadcrumb" className="mb-4 text-xs font-medium text-[#37443D]">
               <Link to="/" className="hover:text-[#0B211C]">
@@ -83,23 +96,6 @@ export default function ExploreHero({ onExploreClick }) {
             </div> */}
           </div>
 
-          {/* Right Image Column with Smooth Cream Fade */}
-          <div className="relative min-h-[260px] sm:min-h-[340px] lg:col-span-7 min-[1400px]:w-[calc(100%+((100vw-1400px)/2))] min-[1400px]:-mr-[calc((100vw-1400px)/2)]">
-            <img
-              src={heroEntranceImg}
-              alt="Manodhya Residency Grand Entrance"
-              className="h-full w-full object-cover"
-            />
-            {/* Left-side gradient blend into the cream text area */}
-            <div
-              aria-hidden="true"
-              className="pointer-events-none absolute inset-0 hidden bg-gradient-to-r from-[#F8F4EA] via-[#F8F4EA]/35 to-transparent lg:block"
-            />
-            <div
-              aria-hidden="true"
-              className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#F8F4EA] via-transparent to-transparent lg:hidden"
-            />
-          </div>
         </div>
       </div>
     </section>

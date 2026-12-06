@@ -23,7 +23,6 @@
 // import heroEntranceImg from '../assets/about/manodhya-entrance-gate.png';
 // import interactiveLaptopImg from '../assets/about/interactive-plot-laptop.png';
 // import colony3dViewImg from '../assets/about/explore-layout-aerial.png';
-// import projectInfoGateImg from '../assets/about/manodhya-entrance-gate2.png';
 // import directEnquiriesMobileImg from '../assets/about/direct-enquiries-mobile.png';
 // import visionGreeneryImg from '../assets/about/green-areas.png';
 
@@ -97,7 +96,6 @@
 //     title: 'Project Information',
 //     description:
 //       'Review approved project information, verified location details and confirmed amenities.',
-//     image: projectInfoGateImg,
 //     icon: FileText,
 //   },
 //   {
@@ -659,6 +657,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion, useReducedMotion } from 'framer-motion';
+import ResponsiveImage from '../components/ui/ResponsiveImage';
 import {
   Home,
   Box,
@@ -678,12 +677,11 @@ import {
 } from 'lucide-react';
 
 // Images
-import heroEntranceImg from '../assets/about/manodhya-entrance-gate.png';
-import interactiveLaptopImg from '../assets/about/interactive-plot-laptop.png';
-import colony3dViewImg from '../assets/about/explore-layout-aerial.png';
-import projectInfoGateImg from '../assets/about/manodhya-entrance-gate2.png';
-import directEnquiriesMobileImg from '../assets/about/direct-enquiries-mobile.png';
-import visionGreeneryImg from '../assets/about/green-areas.png';
+import heroEntranceImg from '../assets/about/manodhya-entrance-gate.webp';
+import interactiveLaptopImg from '../assets/about/interactive-plot-laptop.webp';
+import colony3dViewImg from '../assets/about/explore-layout-aerial.webp';
+import directEnquiriesMobileImg from '../assets/about/direct-enquiries-mobile.webp';
+import visionGreeneryImg from '../assets/about/green-areas.webp';
 
 // Section 2: Project at a Glance
 const GLANCE_CARDS = [
@@ -755,7 +753,7 @@ const CLARITY_CARDS = [
     title: 'Project Information',
     description:
       'Review approved project information, verified location details and confirmed amenities.',
-    image: projectInfoGateImg,
+    image: heroEntranceImg,
     icon: FileText,
   },
   {
@@ -829,13 +827,15 @@ export default function AboutProject() {
       ================================================================= */}
 
       <section className="relative isolate min-h-[400px] w-full overflow-hidden border-b border-[#C9A24A]/25 bg-[#F8F4EA] lg:min-h-[450px]">
-
         {/* Full Section Background Image */}
         <div className="absolute inset-0 z-0">
-          <img
+          <ResponsiveImage
             src={heroEntranceImg}
             alt="Manodhya Residency Grand Entrance"
             className="h-full w-full object-cover object-center"
+            loading="eager"
+            fetchPriority="high"
+            sizes="100vw"
           />
 
           {/* Desktop Gradient Overlay */}
@@ -847,7 +847,6 @@ export default function AboutProject() {
 
         {/* Hero Content Container */}
         <div className="relative z-10 mx-auto flex min-h-[650px] max-w-[1400px] items-center px-0 py-16 sm:py-20 lg:min-h-[680px] lg:py-20">
-
           <div className="grid w-full grid-cols-1 items-center lg:grid-cols-12">
 
             {/* Left Content */}
@@ -1278,10 +1277,11 @@ export default function AboutProject() {
                 >
                   {/* Card Image */}
                   <div className="h-44 w-full overflow-hidden bg-[#18352C] sm:h-48">
-                    <img
+                    <ResponsiveImage
                       src={card.image}
                       alt={card.title}
                       className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                      sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
                     />
                   </div>
 
@@ -1372,10 +1372,11 @@ export default function AboutProject() {
 
               {/* Landscaped Greenery Visual */}
               <div className="relative -mx-4 mt-8 h-48 overflow-hidden rounded-t-2xl sm:mx-0 sm:h-56">
-                <img
+                <ResponsiveImage
                   src={visionGreeneryImg}
                   alt="Manodhya Residency Landscaped Green Surroundings"
                   className="h-full w-full object-cover"
+                  sizes="(min-width: 1024px) 50vw, 100vw"
                 />
 
                 <div

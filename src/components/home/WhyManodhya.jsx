@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion, useReducedMotion } from 'framer-motion';
+import ResponsiveImage from '../ui/ResponsiveImage';
 import {
   Map,
   FileText,
@@ -10,11 +11,11 @@ import {
 } from 'lucide-react';
 
 // 1. Update these 5 filenames to match the exact filenames in your src/assets/hero/ folder
-import mainEntranceImg from '../../assets/hero/manodhya-entrance-gate.png';
-import exploreLayoutImg from '../../assets/hero/explore-layout-aerial.png';
-import confirmedDetailsImg from '../../assets/hero/review-confirmed-details.png';
-import plotEnquiryImg from '../../assets/hero/request-plot-information.png';
-import connectTeamImg from '../../assets/hero/connect-project-team.png';
+import mainEntranceImg from '../../assets/hero/manodhya-entrance-gate.webp';
+import exploreLayoutImg from '../../assets/hero/explore-layout-aerial.webp';
+import confirmedDetailsImg from '../../assets/hero/review-confirmed-details.webp';
+import plotEnquiryImg from '../../assets/hero/request-plot-information.webp';
+import connectTeamImg from '../../assets/hero/connect-project-team.webp';
 
 // Optional: If your project has a shared Container component, uncomment below
 // import Container from './Container';
@@ -334,10 +335,11 @@ export default function WhyManodhya() {
                 viewport={{ once: true, amount: 0.2 }}
                 className="group relative overflow-hidden rounded-[20px] border-2 border-[#E6C56A]/75 bg-[#0B211C] shadow-[0_22px_55px_rgba(11,33,28,0.22)]"
               >
-                <img
+                <ResponsiveImage
                   src={mainEntranceImg}
                   alt="Manodhya Residency Architectural Entrance Gate"
                   className="aspect-[16/9] w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                  sizes="(min-width: 1024px) 50vw, 100vw"
                 />
                 {/* Subtle Warm Bottom Vignette */}
                 <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0B211C]/25 via-transparent to-transparent" />
@@ -364,10 +366,11 @@ export default function WhyManodhya() {
               >
                 {/* Top Landscape Image Area (~170px desktop height) */}
                 <div className="relative h-44 w-full overflow-hidden rounded-t-[19px] bg-[#18352C] lg:h-[170px]">
-                  <img
+                  <ResponsiveImage
                     src={card.image}
                     alt={card.title}
                     className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-110"
+                    sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
                   />
                   <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0B211C]/30 via-transparent to-transparent" />
                 </div>

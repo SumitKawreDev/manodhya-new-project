@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion, useReducedMotion } from 'framer-motion';
+import ResponsiveImage from '../ui/ResponsiveImage';
 import {
   MapPin,
   Navigation,
@@ -15,12 +16,12 @@ import {
 
 // 1. Update these 6 filenames to match the exact filenames in your src/assets/hero/ folder.
 // IMPORTANT: Make sure `locationMapImg` points to the clean aerial map WITHOUT the "Towards Baihar" label.
-import locationMapImg from '../../assets/hero/location-aerial-map-clean.png';
-import govindPalaceImg from '../../assets/hero/govind-palace-marriage-garden.png';
-import districtHospitalImg from '../../assets/hero/balaghat-district-hospital.png';
-import railwayStationImg from '../../assets/hero/balaghat-railway-station.png';
-import busStandImg from '../../assets/hero/balaghat-bus-stand.png';
-import nationalHighwayImg from '../../assets/hero/national-highway-nh543.png';
+import locationMapImg from '../../assets/hero/location-aerial-map-clean.webp';
+import govindPalaceImg from '../../assets/hero/govind-palace-marriage-garden.webp';
+import districtHospitalImg from '../../assets/hero/balaghat-district-hospital.webp';
+import railwayStationImg from '../../assets/hero/balaghat-railway-station.webp';
+import busStandImg from '../../assets/hero/balaghat-bus-stand.webp';
+import nationalHighwayImg from '../../assets/hero/national-highway-nh543.webp';
 
 // Optional: If your project has a shared Container component, uncomment below
 // import Container from './Container';
@@ -314,10 +315,11 @@ export default function LocationConnectivity() {
                 viewport={{ once: true, amount: 0.2 }}
                 className="group relative overflow-hidden rounded-[16px] border-2 border-[#E6C56A]/75 bg-[#0B211C] shadow-[0_22px_55px_rgba(11,33,28,0.22)]"
               >
-                <img
+                <ResponsiveImage
                   src={locationMapImg}
                   alt="Aerial Location Map of Manodhya Residency at Bhatera Road, Balaghat"
                   className="aspect-[16/9] w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                  sizes="(min-width: 1024px) 50vw, 100vw"
                 />
               </motion.div>
             </div>
@@ -399,10 +401,11 @@ export default function LocationConnectivity() {
                 >
                   {/* Top Landscape Image Area */}
                   <div className="relative h-36 w-full overflow-hidden rounded-t-[17px] bg-[#18352C] xl:h-[130px]">
-                    <img
+                    <ResponsiveImage
                       src={place.image}
                       alt={place.title}
                       className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-110"
+                      sizes="(min-width: 1280px) 20vw, (min-width: 640px) 50vw, 100vw"
                     />
                     <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0B211C]/35 via-transparent to-transparent" />
                   </div>

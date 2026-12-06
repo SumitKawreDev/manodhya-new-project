@@ -26,14 +26,12 @@ export default function MainLayout() {
         Skip to main content
       </a>
 
-      {/* Navbar will be integrated here in the next task */}
-        <Navbar/>
+      <Navbar />
       <main id="main-content" className="flex-1 flex flex-col w-full">
         <Outlet />
       </main>
       {CTA_ROUTES.has(pathname) && <GlobalCTA />}
       <Footer />
-      {/* Footer will be integrated here in the subsequent task */}
     </div>
   );
 }

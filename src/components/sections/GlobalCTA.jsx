@@ -2,7 +2,8 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion, useReducedMotion } from 'framer-motion';
 import { ArrowRight, CalendarDays, Phone } from 'lucide-react';
-import entranceImage from '../../assets/hero/manodhya-entrance-gate.png';
+import ResponsiveImage from '../ui/ResponsiveImage';
+import entranceImage from '../../assets/hero/manodhya-entrance-gate.webp';
 
 export default function GlobalCTA() {
   const shouldReduceMotion = useReducedMotion();
@@ -31,17 +32,18 @@ export default function GlobalCTA() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, amount: 0.2 }}
-          className="relative overflow-hidden rounded-[28px] border border-[#C9A24A]/50 bg-[#0B211C] shadow-[0_24px_60px_rgba(11,33,28,0.24)]"
+          className="group relative overflow-hidden rounded-[28px] border border-[#C9A24A]/50 bg-[#0B211C] shadow-[0_24px_60px_rgba(11,33,28,0.24)]"
         >
           <div className="grid grid-cols-1 lg:grid-cols-12">
             <motion.div
               variants={fadeIn}
               className="relative min-h-[260px] sm:min-h-[320px] lg:col-span-5 lg:min-h-[340px]"
             >
-              <img
+              <ResponsiveImage
                 src={entranceImage}
                 alt="Manodhya Residency Grand Entrance"
-                className="h-full w-full object-cover"
+                className="h-full w-full object-cover will-change-transform motion-safe:transition-transform motion-safe:duration-500 motion-safe:ease-out motion-safe:group-hover:scale-[1.025]"
+                sizes="(min-width: 1024px) 40vw, 100vw"
               />
               <div className="pointer-events-none absolute inset-0 hidden bg-gradient-to-r from-transparent via-transparent to-[#0B211C]/40 lg:block" />
             </motion.div>
@@ -114,7 +116,7 @@ export default function GlobalCTA() {
                 <div className="mt-7 flex flex-col items-stretch gap-3.5 sm:flex-row sm:flex-wrap sm:items-center">
                   <Link
                     to="/contact#book-site-visit"
-                    className="group inline-flex items-center justify-center gap-3 rounded-full border border-[#E6C56A] bg-gradient-to-r from-[#DFBE6F] via-[#C9A24A] to-[#B68933] px-6 py-3.5 text-sm font-semibold text-[#0B211C] shadow-[0_10px_25px_-5px_rgba(201,162,74,0.45)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_15px_30px_-5px_rgba(201,162,74,0.65)] sm:text-[15px]"
+                    className="group inline-flex items-center justify-center gap-3 rounded-full border border-[#E6C56A] bg-gradient-to-r from-[#DFBE6F] via-[#C9A24A] to-[#B68933] px-6 py-3.5 text-sm font-semibold text-[#0B211C] shadow-[0_10px_25px_-5px_rgba(201,162,74,0.45)] transition-all duration-300 motion-safe:hover:-translate-y-0.5 hover:shadow-[0_15px_30px_-5px_rgba(201,162,74,0.65)] active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E6C56A] sm:text-[15px]"
                   >
                     <CalendarDays className="h-4 w-4 text-[#0B211C] transition-transform duration-300 group-hover:scale-105" />
                     <span>Book a Site Visit</span>
@@ -123,7 +125,7 @@ export default function GlobalCTA() {
 
                   <Link
                     to="/contact"
-                    className="group inline-flex items-center justify-center gap-2.5 rounded-full border border-white/80 bg-[#0B211C]/40 px-6 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:border-[#E6C56A] hover:bg-[#18352C]/70 sm:text-[15px]"
+                    className="group inline-flex items-center justify-center gap-2.5 rounded-full border border-white/80 bg-[#0B211C]/40 px-6 py-3.5 text-sm font-semibold text-white transition-all duration-300 motion-safe:hover:-translate-y-0.5 hover:border-[#E6C56A] hover:bg-[#18352C]/70 active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E6C56A] sm:text-[15px]"
                   >
                     <Phone className="h-4 w-4 text-[#E6C56A] transition-transform duration-300 group-hover:scale-105" />
                     <span>Contact Us</span>
@@ -131,7 +133,7 @@ export default function GlobalCTA() {
 
                   <Link
                     to="/explore-plots"
-                    className="group inline-flex items-center justify-center gap-2.5 rounded-full border border-white/80 bg-[#0B211C]/40 px-6 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:border-[#E6C56A] hover:bg-[#18352C]/70 sm:text-[15px]"
+                    className="group inline-flex items-center justify-center gap-2.5 rounded-full border border-white/80 bg-[#0B211C]/40 px-6 py-3.5 text-sm font-semibold text-white transition-all duration-300 motion-safe:hover:-translate-y-0.5 hover:border-[#E6C56A] hover:bg-[#18352C]/70 active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E6C56A] sm:text-[15px]"
                   >
                     <span>Explore Plots</span>
                   </Link>

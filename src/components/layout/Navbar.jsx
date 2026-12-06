@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
+import ResponsiveImage from '../ui/ResponsiveImage';
 import {
   ChevronDown,
   ChevronRight,
@@ -13,18 +14,16 @@ import {
   X,
 } from 'lucide-react';
 
-// Safely check if logo exists inside src/assets/logo/ without failing build if located in public/
-const srcLogoModules = import.meta.glob(
-  '/src/assets/**/manodhya-logo*.{png,webp,svg,jpg,jpeg}',
-  { eager: true, import: 'default' }
-);
-const resolvedSrcLogo = Object.values(srcLogoModules)[0] || null;
-
 const LOGO_CANDIDATES = [
-  resolvedSrcLogo,
-  '/assets/logo/manodhya-logo.png',
-  '/assets/manodhya-logo.png',
-].filter(Boolean);
+  '/assets/optimized/manodhya-logo-8d6d879e.webp',
+  '/manodhya-logo.png',
+];
+const LOGO_SRCSET = [
+  '/assets/optimized/manodhya-logo-8d6d879e-320.webp 320w',
+  '/assets/optimized/manodhya-logo-8d6d879e-480.webp 480w',
+  '/assets/optimized/manodhya-logo-8d6d879e-768.webp 768w',
+  '/assets/optimized/manodhya-logo-8d6d879e.webp 791w',
+].join(', ');
 
 const EXPLORE_PLOTS_ITEMS = [
   {
@@ -154,6 +153,24 @@ export default function Navbar() {
   };
 
   // Navigate and smooth-scroll to target section ID if present
+  const scrollToElement = useCallback(
+    (element) => {
+      if (!element) return;
+      if (window.__lenis) {
+        window.__lenis.scrollTo(element, {
+          offset: -112,
+          immediate: Boolean(prefersReducedMotion),
+        });
+      } else {
+        element.scrollIntoView({
+          behavior: prefersReducedMotion ? 'auto' : 'smooth',
+          block: 'start',
+        });
+      }
+    },
+    [prefersReducedMotion]
+  );
+
   const handleSectionNavigation = useCallback(
     (e, targetUrl) => {
       const [targetPath, targetHash] = targetUrl.split('#');
@@ -163,28 +180,18 @@ export default function Navbar() {
       if (targetHash && location.pathname === targetPath) {
         e.preventDefault();
         const element = document.getElementById(targetHash);
-        if (element) {
-          element.scrollIntoView({
-            behavior: prefersReducedMotion ? 'auto' : 'smooth',
-            block: 'start',
-          });
-        }
+        if (element) scrollToElement(element);
         window.history.pushState(null, '', targetUrl);
       } else if (targetHash) {
         e.preventDefault();
         navigate(targetUrl);
         setTimeout(() => {
           const element = document.getElementById(targetHash);
-          if (element) {
-            element.scrollIntoView({
-              behavior: prefersReducedMotion ? 'auto' : 'smooth',
-              block: 'start',
-            });
-          }
+          if (element) scrollToElement(element);
         }, 120);
       }
     },
-    [location.pathname, navigate, prefersReducedMotion]
+    [location.pathname, navigate, scrollToElement]
   );
 
   const currentLogoSrc = LOGO_CANDIDATES[logoIndex];
@@ -224,18 +231,18 @@ export default function Navbar() {
             onClick={(event) => {
               if (location.pathname === '/') {
                 event.preventDefault();
-                document.getElementById('home-hero')?.scrollIntoView({
-                  behavior: prefersReducedMotion ? 'auto' : 'smooth',
-                  block: 'start',
-                });
+                scrollToElement(document.getElementById('home-hero'));
               }
             }}
           >
             {currentLogoSrc ? (
-              <img
+              <ResponsiveImage
                 src={currentLogoSrc}
                 alt="Manodhya Residency"
                 className="h-11 sm:h-13 lg:h-[58px] w-auto object-contain select-none"
+                loading="eager"
+                sizes="180px"
+                srcSet={logoIndex === 0 ? LOGO_SRCSET : undefined}
                 onError={() => {
                   if (logoIndex < LOGO_CANDIDATES.length - 1) {
                     setLogoIndex((prev) => prev + 1);
@@ -243,10 +250,14 @@ export default function Navbar() {
                 }}
               />
             ) : (
-              <img
-                src="/assets/logo/manodhya-logo.png"
+              <ResponsiveImage
+                src="/assets/optimized/manodhya-logo-8d6d879e.webp"
                 alt="Manodhya Residency"
                 className="h-11 sm:h-13 lg:h-[58px] w-auto object-contain"
+                width={791}
+                height={315}
+                loading="eager"
+                sizes="180px"
               />
             )}
           </Link>
@@ -293,12 +304,14 @@ export default function Navbar() {
                         />
 
                         {/* Active Short Green Underline */}
-                        {isExplorePlotsActive && (
-                          <span
-                            className="absolute bottom-0.5 left-1/2 -translate-x-1/2 w-6 h-[2.5px] rounded-full bg-[#156136]"
-                            aria-hidden="true"
-                          />
-                        )}
+                        <span
+                          className={`absolute bottom-0.5 left-0 h-[2px] w-full origin-left bg-[#156136] transition-transform duration-250 ease-[cubic-bezier(0.16,1,0.3,1)] ${
+                            isExplorePlotsActive
+                              ? 'scale-x-100'
+                              : 'scale-x-0 group-hover:scale-x-100'
+                          }`}
+                          aria-hidden="true"
+                        />
                       </button>
                     </div>
 
@@ -365,7 +378,7 @@ export default function Navbar() {
                     to={item.to}
                     end={item.exact}
                     className={({ isActive }) =>
-                      `relative inline-flex items-center py-2 text-[14.5px] xl:text-[15.5px] font-sans tracking-[-0.01em] transition-colors duration-200 whitespace-nowrap ${
+                      `group relative inline-flex items-center py-2 text-[14.5px] xl:text-[15.5px] font-sans tracking-[-0.01em] transition-colors duration-200 whitespace-nowrap ${
                         isActive
                           ? 'text-[#156136] font-semibold'
                           : 'text-[#12261E] font-medium hover:text-[#156136]'
@@ -375,12 +388,14 @@ export default function Navbar() {
                     {({ isActive }) => (
                       <>
                         <span>{item.label}</span>
-                        {isActive && (
-                          <span
-                            className="absolute bottom-0.5 left-1/2 -translate-x-1/2 w-6 h-[2.5px] rounded-full bg-[#156136]"
-                            aria-hidden="true"
-                          />
-                        )}
+                        <span
+                          className={`absolute bottom-0.5 left-0 h-[2px] w-full origin-left bg-[#156136] transition-transform duration-250 ease-[cubic-bezier(0.16,1,0.3,1)] ${
+                            isActive
+                              ? 'scale-x-100'
+                              : 'scale-x-0 group-hover:scale-x-100'
+                          }`}
+                          aria-hidden="true"
+                        />
                       </>
                     )}
                   </NavLink>

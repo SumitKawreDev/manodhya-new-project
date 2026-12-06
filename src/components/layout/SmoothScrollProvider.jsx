@@ -12,7 +12,7 @@ export default function SmoothScrollProvider({ children }) {
     }
 
     const lenis = new Lenis({
-      duration: 1.15,
+      duration: 1.1,
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
       orientation: 'vertical',
       gestureOrientation: 'vertical',
@@ -20,6 +20,8 @@ export default function SmoothScrollProvider({ children }) {
       wheelMultiplier: 1,
       touchMultiplier: 1.5,
     });
+
+    window.__lenis = lenis;
 
     let rafId;
     function raf(time) {
@@ -31,6 +33,7 @@ export default function SmoothScrollProvider({ children }) {
 
     return () => {
       cancelAnimationFrame(rafId);
+      delete window.__lenis;
       lenis.destroy();
     };
   }, []);

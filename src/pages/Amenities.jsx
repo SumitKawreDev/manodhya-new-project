@@ -3,6 +3,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
+import ResponsiveImage from '../components/ui/ResponsiveImage';
 import {
   Home,
   Layers,
@@ -20,12 +21,12 @@ import {
   MessageSquare,
 } from 'lucide-react';
 
-// 1. Update these 5 filenames to match the exact assets in your src/assets/hero/ folder
-import heroEntranceImg from '../assets/amenities/manodhya-entrance-gate.png';
-import internalRoadsImg from '../assets/amenities/internal-roads.png';
-import electricityImg from '../assets/amenities/electricity.png';
-import drainageImg from '../assets/amenities/drainage.png';
-import greenAreasImg from '../assets/amenities/green-areas.png';
+// Reuse optimized assets instead of maintaining duplicate copies.
+import heroEntranceImg from '../assets/about/manodhya-entrance-gate.webp';
+import internalRoadsImg from '../assets/hero/internal-roads.webp';
+import electricityImg from '../assets/hero/electricity.webp';
+import drainageImg from '../assets/hero/drainage.webp';
+import greenAreasImg from '../assets/hero/amenities-main.webp';
 
 // ============================================================================
 // STATUS CONFIGURATION
@@ -134,20 +135,25 @@ export default function Amenities() {
   return (
     <main className="min-h-screen overflow-hidden bg-[#F8F4EA] text-[#37443D]">
       {/* =====================================================================
-          1. AMENITIES HERO SECTION (Split-Style Layout)
+          1. AMENITIES HERO SECTION
       ===================================================================== */}
       <section className="relative isolate min-h-[400px] w-full overflow-hidden border-b border-[#C9A24A]/25 bg-[#F8F4EA] lg:min-h-[450px]">
-        {/* Full-bleed entrance image on desktop */}
-        <div className="absolute inset-y-0 right-0 z-0 hidden w-[55%] lg:block">
-          <img
+        {/* Full Section Background Image */}
+        <div className="absolute inset-0 z-0">
+          <ResponsiveImage
             src={heroEntranceImg}
-            alt="Manodhya Residency Entrance and Landscaping"
+            alt="Manodhya Residency Grand Entrance"
             className="h-full w-full object-cover object-center"
+            loading="eager"
+            fetchPriority="high"
+            sizes="100vw"
           />
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#F8F4EA] via-[#F8F4EA]/40 to-transparent"
-          />
+
+          {/* Desktop Gradient Overlay */}
+          <div className="absolute inset-0 hidden bg-gradient-to-r from-[#F8F4EA] via-[#F8F4EA]/75 to-[#F8F4EA]/10 lg:block" />
+
+          {/* Mobile and Tablet Gradient Overlay */}
+          <div className="absolute inset-0 bg-gradient-to-b from-[#F8F4EA]/95 via-[#F8F4EA]/85 to-[#F8F4EA]/35 lg:hidden" />
         </div>
 
         {/* Top-Right Subtle Botanical Leaf Decoration */}
@@ -176,14 +182,14 @@ export default function Amenities() {
           />
         </svg>
 
-        <div className="mx-auto max-w-[1400px]">
-          <div className="grid grid-cols-1 items-stretch lg:grid-cols-12">
+        <div className="relative z-10 mx-auto flex min-h-[650px] max-w-[1400px] items-center px-0 py-16 sm:py-20 lg:min-h-[680px] lg:py-20">
+          <div className="grid w-full grid-cols-1 items-center lg:grid-cols-12">
             {/* Left Content Column */}
             <motion.div
               variants={fadeUp}
               initial="hidden"
               animate="visible"
-              className="relative z-10 px-4 pt-28 pb-10 sm:px-8 sm:pt-32 sm:pb-12 lg:col-span-6 lg:pt-32 lg:pb-12 xl:pl-14"
+              className="relative z-10 px-4 py-10 sm:px-8 lg:col-span-6 lg:py-16 xl:pl-12"
             >
               {/* Breadcrumb: Home / Amenities */}
               <nav
@@ -263,18 +269,6 @@ export default function Amenities() {
               </div>
             </motion.div>
 
-            {/* Responsive entrance image below the content on mobile and tablet */}
-            <div className="relative h-[220px] sm:h-[260px] lg:hidden">
-              <img
-                src={heroEntranceImg}
-                alt="Manodhya Residency Entrance and Landscaping"
-                className="absolute inset-0 h-full w-full object-cover object-center"
-              />
-              <div
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#F8F4EA] via-transparent to-[#F8F4EA]/30"
-              />
-            </div>
           </div>
         </div>
       </section>
@@ -499,10 +493,11 @@ export default function Amenities() {
                 >
                   {/* Left Facility Image */}
                   <div className="relative h-52 w-full shrink-0 overflow-hidden rounded-[18px] bg-[#18352C] sm:h-auto sm:w-[42%]">
-                    <img
+                    <ResponsiveImage
                       src={item.image}
                       alt={item.title}
                       className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                      sizes="(min-width: 640px) 42vw, 100vw"
                     />
                     <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0B211C]/20 via-transparent to-transparent" />
                   </div>
@@ -585,10 +580,12 @@ export default function Amenities() {
               className="relative w-full max-w-lg overflow-hidden rounded-[24px] border border-[#C9A24A]/60 bg-[#FDFBF6] text-[#0B211C] shadow-2xl"
             >
               <div className="relative h-48 w-full bg-[#18352C]">
-                <img
+                <ResponsiveImage
                   src={activeFacility.image}
+                  loading="eager"
                   alt={activeFacility.title}
                   className="h-full w-full object-cover"
+                  sizes="min(80vw, 512px)"
                 />
                 <button
                   type="button"

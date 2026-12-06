@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion, useReducedMotion } from 'framer-motion';
+import ResponsiveImage from '../ui/ResponsiveImage';
 import {
   Box,
   ArrowRight,
@@ -13,7 +14,7 @@ import {
 } from 'lucide-react';
 
 // 1. Update this filename/path to match the exact master-plan image inside src/assets/hero/
-import masterPlanImage from '../../assets/hero/master-plan-aerial.png';
+import masterPlanImage from '../../assets/hero/master-plan-aerial.webp';
 
 // Visual-only preview controls for the lower-left floating panel (No "2D Plan" included)
 const PREVIEW_CONTROLS = [
@@ -265,10 +266,11 @@ export default function ExploreMasterPlan() {
                 className="group relative overflow-hidden rounded-3xl border-2 border-[#C9A24A]/80 bg-[#0B211C] shadow-[0_22px_55px_rgba(11,33,28,0.22)]"
               >
                 {/* Master Plan Aerial Image */}
-                <img
+                <ResponsiveImage
                   src={masterPlanImage}
                   alt="Manodhya Residency Aerial Master Plan"
                   className="aspect-[16/11] w-full rounded-none object-cover transition-transform duration-700 ease-out group-hover:scale-105 sm:aspect-[16/10]"
+                  sizes="(min-width: 1024px) 50vw, 100vw"
                 />
 
                 {/* Subtle Edge Gradient for Overlay Contrast */}

@@ -12,19 +12,18 @@ import {
   Calendar,
   ArrowRight,
 } from 'lucide-react';
-
-// Dynamically resolve logo if stored inside src/assets/ without breaking build if stored in public/
-const srcLogoModules = import.meta.glob(
-  '/src/assets/**/manodhya-logo*.{png,webp,svg,jpg,jpeg}',
-  { eager: true, import: 'default' }
-);
-const resolvedSrcLogo = Object.values(srcLogoModules)[0] || null;
+import ResponsiveImage from '../ui/ResponsiveImage';
 
 const LOGO_CANDIDATES = [
-  resolvedSrcLogo,
-  '/assets/logo/manodhya-logo.png',
-  '/assets/manodhya-logo.png',
-].filter(Boolean);
+  '/assets/optimized/manodhya-logo-8d6d879e.webp',
+  '/manodhya-logo.png',
+];
+const LOGO_SRCSET = [
+  '/assets/optimized/manodhya-logo-8d6d879e-320.webp 320w',
+  '/assets/optimized/manodhya-logo-8d6d879e-480.webp 480w',
+  '/assets/optimized/manodhya-logo-8d6d879e-768.webp 768w',
+  '/assets/optimized/manodhya-logo-8d6d879e.webp 791w',
+].join(', ');
 
 const QUICK_LINKS = [
   { label: 'Home', to: '/' },
@@ -392,10 +391,13 @@ export default function Footer() {
                   }
                 }}
               >
-                <img
-                  src={currentLogoSrc || '/assets/logo/manodhya-logo.png'}
+                <ResponsiveImage
+                  src={currentLogoSrc || '/assets/optimized/manodhya-logo-8d6d879e.webp'}
                   alt="Manodhya Residency"
                   className="h-14 sm:h-16 w-auto object-contain"
+                  width={791}
+                  height={315}
+                  srcSet={logoIndex === 0 ? LOGO_SRCSET : undefined}
                   onError={() => {
                     if (logoIndex < LOGO_CANDIDATES.length - 1) {
                       setLogoIndex((prev) => prev + 1);

@@ -1,11 +1,11 @@
 // src/data/galleryData.js
 // Update these 6 filenames to match your exact local image filenames inside src/assets/hero/
-import entranceGateImg from '../assets/hero/manodhya-entrance-gate.png';
-import aerialLayoutImg from '../assets/hero/explore-layout-aerial.png';
-import masterPlan2dImg from '../assets/hero/master-plan-aerial.png';
-import internalRoadImg from '../assets/hero/internal-roads.png';
-import greenLandscapeImg from '../assets/hero/green-areas.png';
-import clubhouseConceptImg from '../assets/hero/other-facilities.png';
+import entranceGateImg from '../assets/hero/manodhya-entrance-gate.webp';
+import aerialLayoutImg from '../assets/hero/explore-layout-aerial.webp';
+import masterPlan2dImg from '../assets/hero/master-plan-aerial.webp';
+import internalRoadImg from '../assets/hero/internal-roads.webp';
+import greenLandscapeImg from '../assets/hero/green-areas.webp';
+import clubhouseConceptImg from '../assets/hero/other-facilities.webp';
 
 // 5 Visual Category Definitions for Section 02 (Category Strip) & Section 04 (Filter Chips)
 export const GALLERY_CATEGORIES = [

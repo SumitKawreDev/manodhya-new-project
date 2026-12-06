@@ -2,6 +2,8 @@ import React, { useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, useReducedMotion } from 'framer-motion';
 import { LayoutGrid, ArrowRight, Calendar, MapPin } from 'lucide-react';
+import ResponsiveImage from '../ui/ResponsiveImage';
+import heroPosterManifest from '../../heroPosterManifest.json';
 
 /**
  * REPLACEABLE HERO VIDEO & POSTER ASSET PATHS
@@ -20,7 +22,10 @@ const HERO_VIDEO_MOBILE =
 
 const HERO_VIDEO_POSTER =
   import.meta.env.VITE_HERO_VIDEO_POSTER ||
-  '/assets/hero/manodhya-hero-poster.png';
+  heroPosterManifest.src;
+const HERO_VIDEO_POSTER_SRCSET = import.meta.env.VITE_HERO_VIDEO_POSTER
+  ? undefined
+  : heroPosterManifest.srcSet;
 
 export default function Hero() {
   const videoRef = useRef(null);
@@ -139,11 +144,15 @@ export default function Hero() {
         />
 
         {/* Optional Poster Image Fallback Layer */}
-        <img
+        <ResponsiveImage
             src={HERO_VIDEO_POSTER}
+            srcSet={HERO_VIDEO_POSTER_SRCSET}
             alt=""
             aria-hidden="true"
             onError={(event) => { event.currentTarget.style.display = 'none'; }}
+            loading="eager"
+            fetchPriority="high"
+            sizes="100vw"
             className={`absolute inset-0 z-[1] w-full h-full object-cover object-center transition-opacity duration-700 ${videoStarted ? 'opacity-0' : 'opacity-100'}`}
           />
 
@@ -158,7 +167,6 @@ export default function Hero() {
             loop
             playsInline
             preload="auto"
-            poster={HERO_VIDEO_POSTER}
             onLoadedData={attemptPlayback}
             onCanPlay={attemptPlayback}
             onPlaying={() => setVideoStarted(true)}

@@ -2,6 +2,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
+import ResponsiveImage from '../components/ui/ResponsiveImage';
 import {
   Home,
   Image as ImageIcon,
@@ -20,7 +21,7 @@ import {
 } from 'lucide-react';
 
 // Import hero entrance image and structured gallery data
-import heroEntranceImg from '../assets/hero/manodhya-entrance-gate.png';
+import heroEntranceImg from '../assets/about/manodhya-entrance-gate.webp';
 import {
   GALLERY_CATEGORIES,
   APPROVED_FEATURED_ITEMS,
@@ -174,31 +175,32 @@ export default function Gallery() {
           SECTION 01 – GALLERY HERO
       ===================================================================== */}
       <section className="relative isolate min-h-[400px] w-full overflow-hidden border-b border-[#C9A24A]/25 bg-[#F8F4EA] lg:min-h-[450px]">
-        {/* Full-bleed entrance image on desktop */}
-        <div className="absolute inset-y-0 right-0 z-0 hidden w-[58%] lg:block">
-          <img
+        {/* Full Section Background Image */}
+        <div className="absolute inset-0 z-0">
+          <ResponsiveImage
             src={heroEntranceImg}
-            alt="Manodhya Residency Grand Entrance Architectural Visualisation"
+            alt="Manodhya Residency Grand Entrance"
             className="h-full w-full object-cover object-center"
+            loading="eager"
+            fetchPriority="high"
+            sizes="100vw"
           />
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#F8F4EA] via-[#F8F4EA]/35 to-transparent"
-          />
+          <div className="absolute inset-0 hidden bg-gradient-to-r from-[#F8F4EA] via-[#F8F4EA]/75 to-[#F8F4EA]/10 lg:block" />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#F8F4EA]/95 via-[#F8F4EA]/85 to-[#F8F4EA]/35 lg:hidden" />
           <div className="absolute bottom-4 right-4 z-10 inline-flex items-center gap-1.5 rounded-full border border-[#C9A24A]/60 bg-[#0B211C]/85 px-3.5 py-1.5 text-[11px] font-semibold tracking-wide text-[#F8F4EA] shadow-md backdrop-blur-sm">
             <Box className="h-3.5 w-3.5 text-[#E6C56A]" />
             <span>Architectural Visualisation (CGI)</span>
           </div>
         </div>
 
-        <div className="mx-auto max-w-[1400px]">
-          <div className="grid grid-cols-1 items-stretch lg:grid-cols-12">
+        <div className="relative z-10 mx-auto flex min-h-[650px] max-w-[1400px] items-center px-0 py-16 sm:py-20 lg:min-h-[680px] lg:py-20">
+          <div className="grid w-full grid-cols-1 items-center lg:grid-cols-12">
             {/* Left Content Column */}
             <motion.div
               variants={fadeUp}
               initial="hidden"
               animate="visible"
-              className="relative z-10 px-4 pt-28 pb-10 sm:px-8 sm:pt-32 sm:pb-12 lg:col-span-5 lg:pt-32 lg:pb-16 xl:pl-12"
+              className="relative z-10 px-4 py-10 sm:px-8 lg:col-span-5 lg:py-16 xl:pl-12"
             >
               {/* Breadcrumb: Home / Gallery */}
               <nav
@@ -262,30 +264,6 @@ export default function Gallery() {
               </div>
             </motion.div>
 
-            {/* Right Grand Entrance Image with CGI Badge */}
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ duration: 0.75 }}
-              className="relative h-[280px] sm:h-[360px] lg:hidden"
-            >
-              <img
-                src={heroEntranceImg}
-                alt="Manodhya Residency Grand Entrance Architectural Visualisation"
-                className="absolute inset-0 h-full w-full object-cover object-center"
-              />
-              {/* Smooth cream gradient blend at the top on mobile and tablet */}
-              <div
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#F8F4EA] via-transparent to-transparent lg:hidden"
-              />
-
-              {/* Required CGI Identification Badge on Hero Image */}
-              <div className="absolute bottom-4 right-4 z-10 inline-flex items-center gap-1.5 rounded-full border border-[#C9A24A]/60 bg-[#0B211C]/85 px-3.5 py-1.5 text-[11px] font-semibold tracking-wide text-[#F8F4EA] shadow-md backdrop-blur-sm">
-                <Box className="h-3.5 w-3.5 text-[#E6C56A]" />
-                <span>Architectural Visualisation (CGI)</span>
-              </div>
-            </motion.div>
           </div>
         </div>
       </section>
@@ -427,10 +405,11 @@ export default function Gallery() {
                     }
                     className="relative h-48 w-full overflow-hidden bg-[#18352C] text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A24A]"
                   >
-                    <img
+                    <ResponsiveImage
                       src={item.src}
                       alt={item.alt}
                       className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                      sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
                     />
 
                     {/* Top-Left Image Type Badge */}
@@ -584,10 +563,11 @@ export default function Gallery() {
                       }
                       className="relative h-48 w-full overflow-hidden bg-[#18352C] text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A24A]"
                     >
-                      <img
+                      <ResponsiveImage
                         src={item.src}
                         alt={item.alt}
                         className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                        sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
                       />
 
                       {/* Top-Left Image Type Pill Badge */}
@@ -703,10 +683,12 @@ export default function Gallery() {
               </button>
 
               {/* Selected Fullscreen Image */}
-              <img
+              <ResponsiveImage
                 src={activeLightboxItem.src}
                 alt={activeLightboxItem.alt}
                 className="max-h-[70vh] max-w-full rounded-2xl border border-[#C9A24A]/45 object-contain shadow-2xl"
+                loading="eager"
+                sizes="100vw"
               />
 
               {/* Next Image Button */}
